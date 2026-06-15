@@ -1,0 +1,105 @@
+.extra-charges-section{
+    height: 400px auto;
+    margin: 20px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    border-radius: 1rem;
+    background-color: #1c1c1f;
+}
+.extra-charges-section span{
+    display: flex;
+    margin: 20px 20px;
+    color: #c9a84c;
+}
+.extra-charges-inputs input{
+    display: flex;
+    width: 60%;
+    padding: 20px;
+    border-radius: 0.6rem;
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 0.07);
+    color: white;
+    font-size: 1rem;
+    margin-left: 5%;
+    margin-bottom: 20px;
+}
+.extra-charges-inputs label{
+    margin:0 5%;
+
+}
+
+.bill-generator-btn{
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    padding: 10px;
+    color:#1c1c1f;
+    background-color: #c9a84c;
+    font-size: 2rem;
+    margin-left: 5%;
+    margin-bottom: 10px;
+    border-radius: 1rem;
+    font-weight: 600;
+
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .extra-charges-section {
+        height: auto;
+    }
+
+    .extra-charges-inputs input {
+        width: 90%;
+        margin-left: 5%;
+    }
+
+    .bill-generator-btn {
+        width: 90%;
+        margin-left: 5%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .extra-charges-section {
+        margin: 15px;
+        height: auto;
+    }
+
+    .extra-charges-inputs input {
+        width: 100%;
+        margin-left: 0;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    .extra-charges-inputs label {
+        display: block;
+        margin: 10px 0;
+    }
+
+    .bill-generator-btn {
+        width: 100%;
+        margin-left: 0;
+        font-size: 1.3rem;
+        padding: 15px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .extra-charges-section span {
+        font-size: 1rem;
+    }
+
+    .extra-charges-inputs input {
+        font-size: 0.9rem;
+    }
+
+    .bill-generator-btn {
+        font-size: 1.1rem;
+    }
+}

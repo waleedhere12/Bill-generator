@@ -1,0 +1,273 @@
+.product-section {
+    margin: 20px 30px;
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 1rem;
+    background-color: #1c1c1f;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.product-title {
+    margin-bottom: 20px;
+    color: #c9a84c;
+}
+
+.product-input {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* Header */
+.input-tags {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #1b1b1d;
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 1rem;
+    padding: 15px;
+    color: rgba(255,255,255,0.6);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.input-tags span:nth-child(1),
+.order-number {
+    flex: 0.5;
+}
+
+.input-tags span:nth-child(2),
+.product-name {
+    flex: 2;
+}
+
+.input-tags span:nth-child(3),
+.input-tags span:nth-child(4),
+.input-tags span:nth-child(5),
+.quantity,
+.price,
+.subtotal {
+    flex: 1;
+    text-align: center;
+}
+
+/* Inputs */
+.inputs-for-product-detail {
+    display: flex;
+    gap: 15px;
+}
+
+.product-name-input {
+    flex: 2;
+}
+
+.product-qty-input,
+.product-price-input {
+    flex: 1;
+}
+
+.inputs-for-product-detail input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 0.6rem;
+    border: 1px solid rgba(255,255,255,0.13);
+    outline: none;
+    background-color: rgba(114,112,83,0.151);
+    color: white;
+    font-size: 1.1rem;
+    box-sizing: border-box;
+}
+
+/* List */
+.product-inputs-li {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.product-inputs-li li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    background-color: #1b1b1d;
+    border: 1px solid rgba(255,255,255,0.13);
+    border-radius: 1rem;
+    padding: 15px;
+    color: #d69e1b;
+    font-size: 1.1rem;
+    font-weight: bold;
+    box-sizing: border-box;
+}
+
+.product-inputs-li li span {
+    min-width: 0;
+}
+
+.product-name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.subtotal {
+    color: green;
+}
+
+.remove-btn {
+    flex: 0.5;
+    background: none;
+    border: none;
+    color: red;
+    font-size: 1.5rem;
+    cursor: pointer;
+    text-align: center;
+}
+
+/* Add Button */
+.add-product-btn {
+    width: 100%;
+    padding: 15px;
+    border-radius: 1rem;
+    border: 1px solid rgba(255,255,255,0.13);
+    background-color: #1b1b1d;
+    color: #5a4a25;
+    font-size: 1.2rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.add-product-btn:hover {
+    color: white;
+    background-color: #c9a84c6c;
+    border-color: #c9a84c;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .product-section {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .input-tags {
+        font-size: 0.9rem;
+        padding: 10px;
+        gap: 6px;
+    }
+
+    .product-inputs-li li {
+        font-size: 0.95rem;
+        padding: 12px;
+        gap: 6px;
+    }
+
+    .inputs-for-product-detail {
+        flex-wrap: wrap;
+    }
+
+    .product-name-input {
+        flex: 1 1 100%;
+    }
+
+    .product-qty-input,
+    .product-price-input {
+        flex: 1 1 calc(50% - 8px);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .product-section {
+        margin: 10px;
+        padding: 12px;
+    }
+
+    .product-input {
+        gap: 12px;
+    }
+
+    /* Header still showing */
+    .input-tags {
+        display: flex;
+        font-size: 0.65rem;
+        padding: 8px;
+        gap: 4px;
+        border-radius: 0.7rem;
+    }
+
+    .input-tags span:nth-child(1),
+    .order-number {
+        flex: 0.4;
+    }
+
+    .input-tags span:nth-child(2),
+    .product-name {
+        flex: 1.5;
+    }
+
+    .input-tags span:nth-child(3),
+    .input-tags span:nth-child(4),
+    .input-tags span:nth-child(5),
+    .quantity,
+    .price,
+    .subtotal {
+        flex: 0.8;
+        text-align: center;
+    }
+
+    .inputs-for-product-detail {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .inputs-for-product-detail input {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    /* LI stays flex */
+    .product-inputs-li li {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 4px;
+        padding: 8px;
+        font-size: 0.7rem;
+        border-radius: 0.7rem;
+    }
+
+    .product-name {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .remove-btn {
+        flex: 0.4;
+        font-size: 1rem;
+    }
+
+    .add-product-btn {
+        padding: 12px;
+        font-size: 1rem;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 400px) {
+    .input-tags {
+        font-size: 0.55rem;
+        padding: 7px;
+    }
+
+    .product-inputs-li li {
+        font-size: 0.6rem;
+        padding: 7px;
+    }
+
+    .remove-btn {
+        font-size: 0.9rem;
+    }
+}

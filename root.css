@@ -1,0 +1,23 @@
+root {
+    --bg: #0e0e0f;
+    --bg-card: #161618;
+    --bg-card2: #1c1c1f;
+    --border: rgba(255, 255, 255, 0.07);
+    --border-med: rgba(255, 255, 255, 0.13);
+    --gold: #c9a84c;
+    --gold-dim: #8a6e2f;
+    --gold-glow: rgba(201, 168, 76, 0.12);
+    --text: #e8e6df;
+    --text-muted: #7a7872;
+    --text-dim: #4a4844;
+    --green: #3d8f5f;
+    --green-bg: rgba(61, 143, 95, 0.12);
+    --red: #9f3a3a;
+    --red-bg: rgba(159, 58, 58, 0.10);
+    --font-display: 'DM Serif Display', Georgia, serif;
+    --font-body: 'Outfit', sans-serif;
+    --font-mono: 'DM Mono', 'Courier New', monospace;
+    --radius: 10px;
+    --radius-sm: 6px;
+    --shadow: 0 4px 32px rgba(0, 0, 0, 0.5);
+}

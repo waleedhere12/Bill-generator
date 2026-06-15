@@ -1,0 +1,118 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #161618;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.header {
+    background-color: rgba(14, 14, 15, 0.9);
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 2rem;
+    margin-left: 30px;
+    color: #c9a84c;
+}
+
+.elements {
+    font-size: 1.2rem;
+    margin-right: 30px;
+    display: flex;
+    gap: 20px;
+}
+
+.main-container {
+    display: flex;
+}
+
+.product-details {
+    display: flex;
+    flex-direction: column;
+    /* background-color: #1c1c1f; */
+    width: 60%;
+    margin: 30px 80px;
+    border: 1px solid  rgba(255, 255, 255, 0.07);
+    border-radius: 1rem;
+    gap: 30px;
+    height: auto;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+    .main-container {
+        flex-direction: column;
+    }
+
+    .product-details {
+        width: 90%;
+        margin: 30px auto;
+    }
+
+    .live-receipt-preview {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 0;
+        gap: 10px;
+    }
+
+    .title {
+        margin-left: 0;
+        font-size: 1.5rem;
+    }
+
+    .elements {
+        margin-right: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        font-size: 1rem;
+    }
+
+    .main-container {
+        flex-direction: column;
+    }
+
+    .product-details,
+    .live-receipt-preview {
+        width: 95%;
+        margin: 15px auto;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .title {
+        font-size: 1.2rem;
+    }
+
+    .elements {
+        font-size: 0.8rem;
+        gap: 8px;
+    }
+
+    .product-details,
+    .live-receipt-preview {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+
+

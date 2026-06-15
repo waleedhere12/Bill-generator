@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Generator</title>
+    <link rel="stylesheet" href="bill_generator.css">
+    <link rel="stylesheet" href="bill_generator_shop.css">
+    <link rel="stylesheet" href="bill_generator_product.css">
+    <link rel="stylesheet" href="bill_generator_discount.css">
+    <link rel="stylesheet" href="bill_generator_extra_service.css">
+    <link rel="stylesheet" href="bill-preview.css">
+</head>
+
+<body>
+    <div class="header">
+        <div class="title">
+            <span>◈</span>
+            <span>Bill Generator</span>
+        </div>
+
+        <div class="elements">
+            <span>SMART</span>
+            <span>RECEIPT</span>
+            <span>GENERATOR</span>
+        </div>
+    </div>
+
+    <div class="main-container">
+        <div class="product-details">
+            <!-- individual input for each section -->
+
+            <!-- shop section -->
+            <div class="shop-detail">
+                <span>⬡ SHOP DETAILS</span>
+                <div class="shop-detail-inputs">
+                    <div class="shop-detail-inputs-one">
+                        <div class="shop-company-name">
+                            <label for="">SHOP / COMPANY NAME</label>
+                            <input class="shop-name-input" type="text">
+                        </div>
+
+                        <div class="tagline-address">
+                            <label for="tagline-address">TAGLINE / ADDRESS</label>
+                            <input class="tagline-address-input" type="text">
+                        </div>
+                    </div>
+
+
+
+                    <div class="shop-detail-inputs-two">
+                        <label for="phone">PHONE</label>
+                        <input class="phone-no-input" type="number">
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Product section -->
+            <div class="product-section">
+                <span class="product-title">⬡ PRODUCTS</span>
+                <div class="product-input">
+                    <div class="input-tags">
+                        <span>#</span>
+                        <span>PRODUCT NAME</span>
+                        <span class="qty">QTY</span>
+                        <span>PRICE</span>
+                        <span class="subtotal-tag">SUBTOTAL</span>
+                    </div>
+                    <div class="inputs-for-product-detail">
+                        <input type="text" placeholder="Enter name" class="product-name-input" required>
+                        <input type="number" placeholder="Enter qty" class="product-qty-input" required>
+                        <input type="number" placeholder="Enter enter price" class="product-price-input" required>
+                    </div>
+                    <ul class="product-inputs-li">
+                        <!-- <li>
+                            <span class="order-number">1</span>
+                            <span class="product-name">Milk</span>
+                            <span class="quantity">5</span>
+                            <span class="price">200</span>
+                            <span class="subtotal">200</span>
+                            <span><button class="remove-btn">X</button></span>
+                        </li> -->
+                    </ul>
+                    <button class="add-product-btn">+ Add product</button>
+                </div>
+            </div>
+
+
+             <!-- Discount section -->
+            <div class="discount-section">
+                <span class="discount-tag">⬡ SHOP DETAILS</span>
+                <h2 class="percentage-tag">% Percentage</h2>
+                <span class="discount-value">DISCOUNT VALUE(%)</span>
+                <input class="discount-input" type="number" required>
+            </div>
+
+
+
+            <!-- EXTRA CHARGES -->
+            <div class="extra-charges-section">
+                <span>EXTRA CHARGES</span>
+                <div class="extra-charges-inputs">
+                    <label for="tax">TAX%</label>
+                    <input class="tax-input" type="number" required>
+                    <label for="service">SERVICE CHARGE (RS)</label>
+                    <input class="service-charge-input" type="number" required>
+                    <label for="delivery">DELIVERY CHARGES (RS)</label>
+                    <input class="delivery-charge-input" type="number" required>
+                    <label for="other">OTHER CHARGES</label>
+                    <input class="other-charge-input" type="number" required>
+                </div>
+            </div>
+            <button class="bill-generator-btn">◈ Generate Bill</button>
+        </div>
+
+        <!-- Bill Preview -->
+
+        <div class="live-receipt-preview">
+            <span class="live-receipt">LIVE RECEIPT PREVIEW</span>
+            <div class="frest-mart">
+                <h1 class="frest-mart-tag">Refrest Mart</h1>
+                <div class="tagline-phone-date-div">
+                    <span class="tagline-span">Main bazar</span>
+                    <span class="phone-no-span">03439244036</span>
+                    <span class="data-time-span">2-2-2003</span>
+                </div>
+                <hr>
+                <div class="item-li">
+                    <div class="li-title">
+                        <span>ITEM</span>
+                        <span>QTY</span>
+                        <span>RATE</span>
+                        <span>AMOUNT</span>
+                    </div>
+                    <ul class="li-list">
+                        <!-- <li>
+                            <span>Rice</span>
+                            <span class="qty-preview">0</span>
+                            <span class="price-preview">0</span>
+                            <span>0</span>
+                        </li> -->
+                    </ul>
+                    <hr>
+                </div>
+                <div class="tags-and-value">
+                    <div class="tags-names">
+                        <span >Subtotal</span>
+                        <span>Discount <span class="saved">SAVED</span></span>
+                        <span>After Discount</span>
+                        <span>TAX <span>(5%)</span></span>
+                        <span>Delivery</span>
+                    </div>
+                    <div class="tags-amounts">
+                        <span class="preview-subtotal">RS 0</span>
+                        <span class="discount">RS 0</span>
+                        <span class="after-discount">RS 0</span>
+                        <span class="tax">RS 0</span>
+                        <span class="delivery-charges">RS 0</span>
+                    </div>
+                </div>
+                <hr>
+                <div class="total-amount-div">
+                    <span class="total-amount-tag">Total amount</span>
+                    <span class="total-amount-value">0</span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="bill_generator.js"></script>
+</body>
+
+</html>
